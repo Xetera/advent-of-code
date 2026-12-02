@@ -18,7 +18,6 @@ func main() {
 	}
 	scanner := bufio.NewScanner(file)
 	freq := make(map[int]int)
-
 	for scanner.Scan() {
 		digit, err := strconv.Atoi(scanner.Text())
 		if err != nil {
